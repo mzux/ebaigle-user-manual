@@ -1,0 +1,17 @@
+# E·Baigel LMS Student Manual
+
+> Comprehensive guide and documentation for E·Baigel LMS Student System.
+
+## Manuals
+
+- [Getting Started](/index) - App installation, PC login, and home screen overview.
+- [Homework](/homework) - How to check and submit homework and vocabulary tests.
+- [Textbook](/textbook) - Coursework and textbook curriculum layout.
+- [Test](/test) - CEFR level tests and recommended AI training.
+- [Skill Up](/skillup) - 9 focal areas of AI speech and grammar training.
+- [AI Match](/ai-match) - Point ranking game match with other users' data.
+- [Vocabulary](/vocabulary) - Vocab flashcards, quizzes, and YBM dictionary search.
+- [Phonics](/phonics) - Phonics IPA training with native lip shape videos.
+- [Missions & Ranking](/missions-ranking) - Daily/weekly quests and school ranking metrics.
+- [Reports](/reports) - Visual learning analytics and study calendar tracking.
+- [Inquiry & FAQ](/inquiry) - Microphones settings, login issues, and technical support.
