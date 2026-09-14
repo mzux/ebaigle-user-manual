@@ -6,12 +6,13 @@
 
 - [Getting Started](/index) - App installation, PC login, and home screen overview.
 - [Homework](/homework) - How to check and submit homework and vocabulary tests.
-- [Textbook](/textbook) - Coursework and textbook curriculum layout.
-- [Test](/test) - CEFR level tests and recommended AI training.
-- [Skill Up](/skillup) - 9 focal areas of AI speech and grammar training.
-- [AI Match](/ai-match) - Point ranking game match with other users' data.
+- [Textbook](/textbook) - Coursework and textbook curriculum layout (YBM & NE 능률 6 series, 14 volumes).
+- [Test](/test) - CEFR 10-level diagnostic test and recommended AI training.
+- [NELT](/nelt) - NE 능률 official English level test (NELT) guide and performance reports.
+- [Skill Up](/skillup) - 10 focal areas of AI speech, reading, writing, and grammar training.
+- [AI Match](/ai-match) - 5 game modes competing with other users' learning data in real-time.
 - [Vocabulary](/vocabulary) - Vocab flashcards, quizzes, and YBM dictionary search.
 - [Phonics](/phonics) - Phonics IPA training with native lip shape videos.
-- [Missions & Ranking](/missions-ranking) - Daily/weekly quests and school ranking metrics.
+- [Missions & Ranking](/missions-ranking) - Daily/weekly quests and school/national ranking metrics.
 - [Reports](/reports) - Visual learning analytics and study calendar tracking.
-- [Inquiry & FAQ](/inquiry) - Microphones settings, login issues, and technical support.
+- [Inquiry & FAQ](/inquiry) - Troubleshooting, screenshot submission, and KakaoTalk customer support channel.
