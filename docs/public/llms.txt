@@ -4,15 +4,18 @@
 
 ## Manuals
 
-- [Getting Started](/index) - App installation, PC login, and home screen overview.
-- [Homework](/homework) - How to check and submit homework and vocabulary tests.
-- [Textbook](/textbook) - Coursework and textbook curriculum layout (YBM & NE 능률 6 series, 14 volumes).
-- [Test](/test) - CEFR 10-level diagnostic test and recommended AI training.
-- [NELT](/nelt) - NE 능률 official English level test (NELT) guide and performance reports.
-- [Skill Up](/skillup) - 10 focal areas of AI speech, reading, writing, and grammar training.
-- [AI Match](/ai-match) - 5 game modes competing with other users' learning data in real-time.
-- [Vocabulary](/vocabulary) - Vocab flashcards, quizzes, and YBM dictionary search.
-- [Phonics](/phonics) - Phonics IPA training with native lip shape videos.
-- [Missions & Ranking](/missions-ranking) - Daily/weekly quests and school/national ranking metrics.
-- [Reports](/reports) - Visual learning analytics and study calendar tracking.
-- [Inquiry & FAQ](/inquiry) - Troubleshooting, screenshot submission, and KakaoTalk customer support channel.
+- [Portal & Overview](/) - Platform introduction, 3-step learning process, and manual directory.
+- [Access Guide](/access) - (01) Recommended system requirements, PC browser access, and mobile app setup.
+- [Login & Home Screen](/login-home) - (02) Account login, password reset, and 5 key home dashboard sections.
+- [Main Contents Guide](/contents) - (03) Overview of top 5 GNB learning areas and navigation.
+- [Textbook](/textbook) - (04) Coursework and textbook curriculum layout (YBM & NE 능률 6 series, 14 volumes).
+- [Test](/test) - (05) CEFR 10-level diagnostic test and recommended AI training.
+- [Skill Up](/skillup) - (06) 10 focal areas of AI speech, reading, writing, and grammar training.
+- [AI Match](/ai-match) - (07) 5 game modes competing with other users' learning data in real-time.
+- [Vocabulary](/vocabulary) - (08) Vocab flashcards, quizzes, and YBM dictionary search.
+- [Phonics](/phonics) - (09) Phonics IPA training with native lip shape videos.
+- [Missions & Ranking](/missions-ranking) - (10) Daily/weekly quests and school/national ranking metrics.
+- [Reports](/reports) - (11) Visual learning analytics and study calendar tracking.
+- [Homework](/homework) - (12) How to check and submit homework and vocabulary tests.
+- [Inquiry & FAQ](/inquiry) - (13) Troubleshooting, screenshot submission, and KakaoTalk customer support channel.
+- [NELT](/nelt) - (14) NE 능률 official English level test (NELT) guide and performance reports.
